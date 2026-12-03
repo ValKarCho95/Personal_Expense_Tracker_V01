@@ -18,7 +18,6 @@ void main()
 	ifstream data(R"(C:\Users\Karthik\OneDrive\Desktop\P2database.txt)");
 	getline(data, line);
 	cout << "1: Create a new months account\n2: add to an existing month\n3: view an existing months account";
-	cout << "\nenter 1 to create a new tracker 0 to view and edit old ones: ";
 	cin >> n;
 	if (n == 1)
 	{

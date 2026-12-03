@@ -40,7 +40,7 @@ public:
 			cin >> t1.date;
 			cout << "enter Transaction amount: ";
 			cin >> t1.Tr_Amount;
-			if (t1.Tr_Amount > balance)
+			if (t1.Tr_Amount > balance and t1.Tr_type == 1)
 			{
 				cout << "\nALERT: NOT ENOUGH BALANCE: RE ENTER DATA\n";
 				continue;

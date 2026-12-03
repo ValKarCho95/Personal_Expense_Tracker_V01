@@ -57,8 +57,6 @@ The intended menu operations are:
 2. Add transactions to an existing month.
 3. View a monthly account and spending summary.
 
-**Known menu issue:** The current implementation uses `0` to add transactions, despite displaying option `2`. Selecting `1` creates an account and then also opens the display prompt. Menu routing needs correction.
-
 Transaction types are `1` for outgoing and `2` for incoming. Dates are entered as `DD-MM-YY`. The current input accepts integer amounts, so use whole rupees consistently; decimal amounts are not supported. Categories and notes currently accept only a single word.
 
 ## Data Storage

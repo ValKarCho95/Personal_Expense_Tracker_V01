@@ -88,8 +88,6 @@ The percentage in the spending summary is the category's share of total recorded
 - Transactions cannot yet be edited or deleted.
 - A budget is stored, but budget-crossing alerts are not implemented.
 - Automatic balance carryover between months is not implemented.
-- Income larger than the available balance is incorrectly rejected.
-- Transaction IDs can repeat between sessions and increment twice during entry.
 - Creating an existing month can overwrite its base information while retaining old transactions.
 - Empty, missing, or malformed files are not handled safely in every operation.
 - Date, transaction type, category, and numeric input validation need improvement.
